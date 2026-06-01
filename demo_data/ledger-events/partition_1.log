@@ -1,0 +1,12 @@
+{"topic": "ledger-events", "partition": 1, "offset": 0, "key": "acct-0", "value": {"entry_id": 0, "delta": 10, "account": 0}, "timestamp_ms": 1776367421320}
+{"topic": "ledger-events", "partition": 1, "offset": 1, "key": "acct-1", "value": {"entry_id": 1, "delta": -10, "account": 1}, "timestamp_ms": 1776367421320}
+{"topic": "ledger-events", "partition": 1, "offset": 2, "key": "acct-2", "value": {"entry_id": 2, "delta": 10, "account": 2}, "timestamp_ms": 1776367421320}
+{"topic": "ledger-events", "partition": 1, "offset": 3, "key": "acct-3", "value": {"entry_id": 3, "delta": -10, "account": 3}, "timestamp_ms": 1776367421320}
+{"topic": "ledger-events", "partition": 1, "offset": 4, "key": "acct-0", "value": {"entry_id": 4, "delta": 10, "account": 0}, "timestamp_ms": 1776367421320}
+{"topic": "ledger-events", "partition": 1, "offset": 5, "key": "acct-1", "value": {"entry_id": 5, "delta": -10, "account": 1}, "timestamp_ms": 1776367421320}
+{"topic": "ledger-events", "partition": 1, "offset": 6, "key": "acct-2", "value": {"entry_id": 6, "delta": 10, "account": 2}, "timestamp_ms": 1776367421320}
+{"topic": "ledger-events", "partition": 1, "offset": 7, "key": "acct-3", "value": {"entry_id": 7, "delta": -10, "account": 3}, "timestamp_ms": 1776367421320}
+{"topic": "ledger-events", "partition": 1, "offset": 8, "key": "acct-0", "value": {"entry_id": 8, "delta": 10, "account": 0}, "timestamp_ms": 1776367421320}
+{"topic": "ledger-events", "partition": 1, "offset": 9, "key": "acct-1", "value": {"entry_id": 9, "delta": -10, "account": 1}, "timestamp_ms": 1776367421320}
+{"topic": "ledger-events", "partition": 1, "offset": 10, "key": "acct-2", "value": {"entry_id": 10, "delta": 10, "account": 2}, "timestamp_ms": 1776367421320}
+{"topic": "ledger-events", "partition": 1, "offset": 11, "key": "acct-3", "value": {"entry_id": 11, "delta": -10, "account": 3}, "timestamp_ms": 1776367421320}

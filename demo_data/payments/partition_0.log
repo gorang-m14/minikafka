@@ -1,0 +1,8 @@
+{"topic": "payments", "partition": 0, "offset": 0, "key": "user-1", "value": {"payment_id": 1, "amount": 101, "status": "created"}, "timestamp_ms": 1776367421319}
+{"topic": "payments", "partition": 0, "offset": 1, "key": "user-3", "value": {"payment_id": 3, "amount": 103, "status": "created"}, "timestamp_ms": 1776367421319}
+{"topic": "payments", "partition": 0, "offset": 2, "key": "user-1", "value": {"payment_id": 6, "amount": 106, "status": "created"}, "timestamp_ms": 1776367421319}
+{"topic": "payments", "partition": 0, "offset": 3, "key": "user-3", "value": {"payment_id": 8, "amount": 108, "status": "created"}, "timestamp_ms": 1776367421320}
+{"topic": "payments", "partition": 0, "offset": 4, "key": "user-1", "value": {"payment_id": 11, "amount": 111, "status": "created"}, "timestamp_ms": 1776367421320}
+{"topic": "payments", "partition": 0, "offset": 5, "key": "user-3", "value": {"payment_id": 13, "amount": 113, "status": "created"}, "timestamp_ms": 1776367421320}
+{"topic": "payments", "partition": 0, "offset": 6, "key": "user-1", "value": {"payment_id": 16, "amount": 116, "status": "created"}, "timestamp_ms": 1776367421320}
+{"topic": "payments", "partition": 0, "offset": 7, "key": "user-3", "value": {"payment_id": 18, "amount": 118, "status": "created"}, "timestamp_ms": 1776367421320}

@@ -1,0 +1,30 @@
+{
+  "produced_events": 32,
+  "payments_partition_distribution": {
+    "0": 8,
+    "1": 0,
+    "2": 12
+  },
+  "fraud_service_read_counts": {
+    "payments_p0": 8,
+    "payments_p1": 0,
+    "payments_p2": 10
+  },
+  "committed_offsets": {
+    "payments_p0": 8,
+    "payments_p1": 0,
+    "payments_p2": 10
+  },
+  "topic_stats": {
+    "payments": {
+      "partitions": 3,
+      "messages_persisted": 0,
+      "flushes": 0
+    },
+    "ledger-events": {
+      "partitions": 2,
+      "messages_persisted": 0,
+      "flushes": 0
+    }
+  }
+}

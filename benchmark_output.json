@@ -1,0 +1,19 @@
+{
+  "messages_produced": 8000,
+  "produce_seconds": 0.8217,
+  "produce_msgs_per_sec": 9735.4,
+  "messages_consumed": 8000,
+  "consume_seconds": 14.6001,
+  "consume_msgs_per_sec": 547.94,
+  "partitions": 8,
+  "producers": 4,
+  "batch_size": 200,
+  "flush_interval_ms": 20,
+  "topic_stats": {
+    "events": {
+      "partitions": 8,
+      "messages_persisted": 0,
+      "flushes": 0
+    }
+  }
+}
